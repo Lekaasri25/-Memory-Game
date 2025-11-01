@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Card Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Start Screen -->
+  <div id="start-screen" class="start-screen">
+  <h1>🃏 MEMORY CARD FLIP GAME</h1>
+  <p>Test your memory skills by matching pairs of cards. Flip the cards, remember their positions, and find all the matching pairs as quickly as you can!</p>
+  <div class="difficulty-container">
+    <p class="difficulty-label">Select Difficulty:</p>
+    <div class="difficulty-box">
+      <button onclick="startGame('easy')">Easy  (4x4)</button>
+      <button onclick="startGame('medium')">Medium (6x6)</button>
+      <button onclick="startGame('hard')">Hard  (8x8)</button>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Game Screen -->
+  <div id="game-container" class="hidden">
+    <h2 id="moves">Moves: 0</h2>
+    <h2 id="timer">Time: 0s</h2>
+    <div class="game-board"></div>
+  </div>
+
+  <!-- Win Popup -->
+  <div id="popup" class="popup hidden">
+    <h2>🎉 Congratulations!</h2>
+    <p id="final-score"></p>
+    <button onclick="restartGame()">Play Again</button>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</body>
+</html>

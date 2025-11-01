@@ -1,0 +1,160 @@
+/* Heading */
+.start-screen h1 {
+  font-family: 'Impact', 'Arial Black', sans-serif; /* bold, eye-catching font */
+  font-size: 3rem; /* bigger size */
+  font-weight: bold;
+  color: #2e3d49;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+/* Description */
+.start-screen p {
+  font-family: Arial, sans-serif;
+  font-size: 1.2rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto; /* centers the text */
+  line-height: 1.5;
+  text-align: center;
+}
+
+.difficulty-container {
+  margin-top: 100px; /* space from description paragraph */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center the label and buttons */
+}
+
+.difficulty-label {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px; /* space between label and buttons */
+  color: #2e3d49;
+}
+
+.difficulty-box {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.difficulty-box button {
+  width: 150px;
+  height: 150px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Different colors for each button */
+.difficulty-box button:nth-child(1) {
+  background: #4CAF50; /* Green for Easy */
+}
+.difficulty-box button:nth-child(1):hover {
+  background: #416e44;
+}
+
+.difficulty-box button:nth-child(2) {
+  background: #ff9800; /* Orange for Medium */
+}
+.difficulty-box button:nth-child(2):hover {
+  background: #a16e2e;
+}
+
+.difficulty-box button:nth-child(3) {
+  background: #f44336; /* Red for Hard */
+}
+.difficulty-box button:nth-child(3):hover {
+  background: #662624;
+}
+
+
+/* Game Board */
+.game-board {
+  display: grid;
+  gap: 20px; /* reduced from 15px */
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.card {
+  background: #2e3d49;
+  color: white;
+  font-size: 3rem;   /* bigger font */
+  width: 100px;      /* bigger card */
+  height: 100px;     /* bigger card */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  cursor: pointer;
+  transform: scale(1);
+  transition: transform 0.3s, background 0.3s;
+}
+
+
+
+.card.flipped {
+  background: #fff;
+  color: #333;
+  transform: rotateY(180deg);
+}
+
+.card.matched {
+  background: #4caf50;
+  color: white;
+  cursor: default;
+}
+
+/* Popup */
+.popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.popup button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: #ff6b6b;
+  color: white;
+  cursor: pointer;
+}
+
+.popup button:hover {
+  background: #ff3b3b;
+}
+
+.hidden {
+  display: none;
+}
+/* Moves and Timer */
+#moves, #timer {
+  font-family: 'Arial', sans-serif; /* bold, eye-catching font */
+  font-size: 2rem; /* bigger size */
+  color: #0b0861;  /* choose any color you like */
+  font-weight: bold;
+  margin: 10px 0;  /* spacing between them */
+  text-align: center;
+}
+
+/* Optional: give them a little shadow for effect */
+#moves, #timer {
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
